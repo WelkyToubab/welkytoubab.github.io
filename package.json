@@ -1,0 +1,22 @@
+{
+  "name": "welkypedia-dot-org",
+  "version": "1.0.0",
+  "description": "![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)",
+  "main": ".eleventy.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WelkyToubab/welkytoubab.github.io.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WelkyToubab/welkytoubab.github.io/issues"
+  },
+  "homepage": "https://github.com/WelkyToubab/welkytoubab.github.io#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
