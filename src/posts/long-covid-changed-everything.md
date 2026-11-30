@@ -1,6 +1,6 @@
 ---
 layout: base
-title: TEST
+title: Long COVID Changed Everything
 date: 2026-11-29
 ---
 
