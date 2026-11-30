@@ -47,6 +47,24 @@
     margin-bottom: 0.4rem;
   }
 
+  nav {
+    display: flex;
+    gap: 1.5rem;
+    padding-bottom: 0.8rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--accent);
+    font-family: var(--font-mono);
+  }
+  
+  nav a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  
+  nav a:hover {
+    color: var(--heading);
+  }
+
   p {
     font-size: 1rem;
     margin: 0.4rem 0 0.9rem 0;
@@ -78,10 +96,6 @@
     margin-bottom: 0.45rem;
   }
 
-  .role {
-    font-weight: 600;
-  }
-
   .org {
     font-style: italic;
     margin-top: -0.4rem;
@@ -92,8 +106,8 @@
 <body>
 
 <nav>
-  <a href="/">Resume</a>
-  <a href="/posts/">Blog</a>
+  <a href="/">Blog</a>
+  <a href="/resume/">Resume</a>
 </nav>
 
 {{ content | safe }}
